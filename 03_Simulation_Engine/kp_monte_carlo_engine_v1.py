@@ -32,8 +32,6 @@ import matplotlib.pyplot as plt
 # 1. PROJECT CONFIGURATION
 # ============================================================
 
-from pathlib import Path
-
 ROOT = Path(__file__).resolve().parent.parent
 
 DATA_FILE = ROOT / "01_Original_Data" / "CSV2_KP_simulation_pool.csv"
