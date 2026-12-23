@@ -68,10 +68,6 @@ Changes to the source dataset should be documented because they can affect the n
 
 ## 5. Repository Organisation
 
-The principal project directories are:
-
-## 5. Repository Organisation
-
 | Directory | Purpose and availability |
 |---|---|
 | `01_Original_Data/` | Local working directory for the authorised input dataset. Not included in the public repository. |
