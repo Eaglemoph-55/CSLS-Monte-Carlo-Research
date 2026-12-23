@@ -85,7 +85,7 @@ def classify_release(t50):
 def load_data():
 
     print("\n" + "=" * 70)
-    print("CSLS MONTE CARLO SIMULATION ENGINE - VERSION 2")
+    print("CSLS MONTE CARLO SIMULATION ENGINE - VERSION 2.1")
     print("PUBLICATION-LEVEL CLUSTER BOOTSTRAP")
     print("=" * 70)
 
