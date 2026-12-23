@@ -93,6 +93,7 @@ The publication-level sensitivity analysis found substantial changes in some cla
 
 - [Research Methodology](06_Research_Documentation/methodology.md)
 - [Data Management and Reproducibility Guide](06_Research_Documentation/data_and_reproducibility.md)
+- [Download the Full Research Report (PDF)](06_Research_Documentation/CSLS_Monte_Carlo_Research_Report.pdf)
 
 ## Important limitations
 
