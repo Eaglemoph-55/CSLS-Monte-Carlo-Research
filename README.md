@@ -119,12 +119,18 @@ The input dataset is not included in this repository pending confirmation of its
 
 The project was run in Python 3.14.6 with NumPy 2.4.6, pandas 3.0.3, SciPy 1.18.0, and Matplotlib 3.11.0.
 
-See `requirements.txt` for the package list. Exact reproducibility may depend on the final scripts, input data, and package versions.
+See `requirements.txt` for the package list. Reproducing the published analyses requires the authorised input dataset, the corresponding simulation scripts, and compatible package versions. Differences in these components may affect the results.
 
 ## Research integrity and status
 
-This is an independent computational research project. The repository documents code and exploratory analyses; it is not, by itself, a peer-reviewed publication. Results and methodological descriptions will be updated as the final scripts and outputs are reviewed.
+This is an independent computational research project. The repository documents the scripts, numerical outputs, visualisations, and methodology supporting the exploratory analyses. It is not, by itself, a peer-reviewed publication. Release v0.1.0 represents the published computational work documented in this repository. Any future substantive corrections or improvements will be documented in subsequent releases.
 
 ## Citation
 
-A formal citation should be added when the project has a stable release or archived version. Until then, cite the repository URL and access date if referencing this work.
+The project has an initial published release, v0.1.0. Citation metadata are provided in the repository's `CITATION.cff` file. The release contains the simulation scripts, selected numerical outputs, visualisations, and supporting research documentation.
+
+## Published Release
+
+**Current release:** v0.1.0
+
+[View CSLS Monte Carlo Research v0.1.0](https://github.com/Eaglemoph-55/CSLS-Monte-Carlo-Research/releases/tag/v0.1.0)
