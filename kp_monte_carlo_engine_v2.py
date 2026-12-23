@@ -36,10 +36,7 @@ import matplotlib.pyplot as plt
 # 1. PROJECT CONFIGURATION
 # ============================================================
 
-ROOT = Path(
-    r"C:\Users\user\Documents\ERASMUS\COMPUTATION"
-    r"\Monte Carlo Research\Project01_Drug Release"
-)
+ROOT = Path(__file__).resolve().parent.parent
 
 DATA_FILE = (
     ROOT / "01_Original_Data" /
@@ -452,6 +449,7 @@ def run_cluster_bootstrap(df):
 # 7. COMPARE VERSION 1 VS VERSION 2.1
 # ============================================================
 
+
 def compare_versions(summary_v2):
 
     v1_file = (
@@ -508,12 +506,13 @@ def compare_versions(summary_v2):
                 "MC_Median_t50_h",
                 "Cluster_Bootstrap_Median_t50_h",
                 "V1_CI_width_h",
-                "V2_CI_width_h"
+                "V2_1_CI_width_h"
             ]
         ].to_string(index=False)
     )
 
     return comparison
+
 
 
 

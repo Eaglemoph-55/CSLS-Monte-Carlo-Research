@@ -32,18 +32,17 @@ import matplotlib.pyplot as plt
 # 1. PROJECT CONFIGURATION
 # ============================================================
 
-ROOT = Path(
-    r"C:\Users\user\Documents\ERASMUS\COMPUTATION"
-    r"\Monte Carlo Research\Project01_Drug Release"
-)
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
 
 DATA_FILE = ROOT / "01_Original_Data" / "CSV2_KP_simulation_pool.csv"
+
 RESULTS_DIR = ROOT / "04_Results"
 FIGURES_DIR = ROOT / "05_Visualizations"
 
 RESULTS_DIR.mkdir(parents=True, exist_ok=True)
 FIGURES_DIR.mkdir(parents=True, exist_ok=True)
-
 N_ITERATIONS = 5000
 RANDOM_SEED = 42
 CONFIDENCE_LEVEL = 0.95

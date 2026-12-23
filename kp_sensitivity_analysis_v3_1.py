@@ -37,10 +37,7 @@ import matplotlib.pyplot as plt
 # 1. PROJECT PATHS
 # ============================================================
 
-PROJECT_DIR = Path(
-    r"C:\Users\user\Documents\ERASMUS\COMPUTATION"
-    r"\Monte Carlo Research\Project01_Drug Release"
-)
+PROJECT_DIR = Path(__file__).resolve().parent.parent
 
 DATA_FILE = (
     PROJECT_DIR /
@@ -379,13 +376,13 @@ extreme_records = pd.concat(
 
 structure_summary.to_csv(
     RESULTS_DIR /
-    "KP_V3_structure_distribution_summary.csv",
+    "KP_v3_1_structure_distribution_summary.csv",
     index=False
 )
 
 extreme_records.to_csv(
     RESULTS_DIR /
-    "KP_V3_extreme_t50_records.csv",
+    "KP_v3_1_extreme_t50_records.csv",
     index=False
 )
 
@@ -442,7 +439,7 @@ publication_report = pd.DataFrame(
 
 publication_report.to_csv(
     RESULTS_DIR /
-    "KP_V3_publication_contributions.csv",
+    "KP_v3_1_publication_contributions.csv",
     index=False
 )
 
@@ -541,7 +538,7 @@ influence_report = influence_report.sort_values(
 
 influence_report.to_csv(
     RESULTS_DIR /
-    "KP_V3_leave_one_publication_out.csv",
+    "KP_v3_1_leave_one_publication_out.csv",
     index=False
 )
 
@@ -563,7 +560,7 @@ most_influential = (
 
 most_influential.to_csv(
     RESULTS_DIR /
-    "KP_V3_most_influential_publications.csv",
+    "KP_v3_1_most_influential_publications.csv",
     index=False
 )
 
@@ -615,10 +612,10 @@ for ax, structure in zip(axes, structures):
     values = group["t50_h"].to_numpy()
 
     ax.boxplot(
-        values,
-        vert=True,
-        showfliers=True
-    )
+    values,
+    orientation="vertical",
+    showfliers=True
+)
 
     # Add individual observations with slight horizontal jitter.
     jitter = rng.uniform(
@@ -659,7 +656,7 @@ plt.tight_layout()
 
 graph_file = (
     GRAPH_DIR /
-    "KP_V3_t50_distribution_by_structure.png"
+    "KP_v3_1_t50_distribution_by_structure.png"
 )
 
 plt.savefig(
