@@ -75,6 +75,25 @@ These values are mathematical outputs under a common-hour assumption, not verifi
 
 The publication-level sensitivity analysis found substantial changes in some class medians when individual publications were omitted. The Synthetic class was particularly sensitive to the publication contributing most of its records. The Inorganic result is also fragile because it is based on only two contributing publications.
 
+## Visual Results
+
+### Version 1: Empirical Bootstrap
+
+![V1 Monte Carlo median t50 comparison](05_Visualizations/KP_MC_median_t50_comparison_v1.png)
+
+### Version 2.1: Publication-Cluster Bootstrap
+
+![V1 and V2.1 comparison](05_Visualizations/KP_MC_v1_v2_1_comparison.png)
+
+### Version 3.1: Distribution and Sensitivity Analysis
+
+![t50 distribution by material structure](05_Visualizations/KP_v3_1_t50_distribution_by_structure.png)
+
+## Additional Research Documentation
+
+- [Research Methodology](06_Research_Documentation/methodology.md)
+- [Data Management and Reproducibility Guide](06_Research_Documentation/data_and_reproducibility.md)
+
 ## Important limitations
 
 1. **Time-unit harmonisation is unverified.** The original source papers' time units have not been independently checked across all records. The t50 values are therefore reported as indices under an assumed common-hour convention.
