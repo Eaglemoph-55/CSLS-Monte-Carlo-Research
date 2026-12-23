@@ -5,17 +5,9 @@ Created on Tue Dec 22 14:19:52 2026
 @author: user
 """
 
-# -*- coding: utf-8 -*-
-"""
-Created on Tue Dec 22 13:46:43 2026
-
-@author: user
-"""
-
-
 # ============================================================
 # CSLS MONTE CARLO SIMULATION PROJECT
-# VERSION 3: PUBLICATION INFLUENCE AND SENSITIVITY ANALYSIS
+# VERSION 3.1: PUBLICATION INFLUENCE AND SENSITIVITY ANALYSIS
 #
 # Purpose:
 # 1. Examine extreme t50 values.
@@ -57,7 +49,7 @@ GRAPH_DIR.mkdir(parents=True, exist_ok=True)
 # ============================================================
 
 print("\n" + "=" * 70)
-print("CSLS MONTE CARLO SIMULATION ENGINE - VERSION 3")
+print("CSLS MONTE CARLO SIMULATION ENGINE - VERSION 3.1")
 print("PUBLICATION INFLUENCE AND SENSITIVITY ANALYSIS")
 print("=" * 70)
 
@@ -263,34 +255,6 @@ print("Unique publications:", df["Publication"].nunique())
 print("Molecular structures:", df["Molecular_Structure"].nunique())
 print("Minimum recalculated t50 (h):", df["t50_h"].min())
 print("Maximum recalculated t50 (h):", df["t50_h"].max())
-
-
-
-df = df[
-    np.isfinite(df["t50_h"]) &
-    (df["t50_h"] > 0)
-].copy()
-
-if df.empty:
-    raise ValueError(
-        "No valid positive t50 records remain."
-    )
-
-print("\nDATASET CHECK")
-print("-" * 50)
-
-print(f"Eligible records: {len(df)}")
-
-print(
-    "Unique publications:",
-    df["Publication"].nunique()
-)
-
-print(
-    "Molecular structures:",
-    df["Molecular_Structure"].nunique()
-)
-
 
 # ============================================================
 # 3. EXTREME-VALUE AND DISTRIBUTION ANALYSIS
@@ -648,7 +612,7 @@ for ax, structure in zip(axes, structures):
     )
 
 fig.suptitle(
-    "CSLS Version 3: t50 Distribution by Molecular Structure",
+    "CSLS Version 3.1: t50 Distribution by Molecular Structure",
     fontsize=14
 )
 
@@ -676,7 +640,7 @@ print(graph_file)
 # ============================================================
 
 print("\n" + "=" * 70)
-print("VERSION 3 ANALYSIS COMPLETED")
+print("VERSION 3.1 ANALYSIS COMPLETED")
 print("=" * 70)
 
 print("\nOUTPUT FILES")
