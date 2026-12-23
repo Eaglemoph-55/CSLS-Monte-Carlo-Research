@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software or its research outputs, please cite it as follows."
+title: "CSLS Monte Carlo Research: Computational Analysis of Korsmeyer–Peppas Drug-Release Parameters"
+type: software
+authors:
+  - family-names: "Amu-Nnadi"
+    given-names: "Godfirst"
+version: 0.1.0
+date-released: 2026-12-23
+url: "https://github.com/Eaglemoph-55/CSLS-Monte-Carlo-Research"
+abstract: >
+  An exploratory Python-based computational research project applying
+  empirical record-level bootstrap, publication-cluster bootstrap, and
+  publication influence sensitivity analysis to literature-derived
+  Korsmeyer–Peppas drug-release kinetic parameters.
+keywords:
+  - Monte Carlo simulation
+  - Bootstrap
+  - Korsmeyer–Peppas model
+  - Drug release kinetics
+  - Sensitivity analysis
+  - Computational research
